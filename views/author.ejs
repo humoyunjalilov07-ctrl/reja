@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="/main.css">
+	<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" />
+	<script src="//maxcdn.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min. js"></script>
+	<title>PORTFOLIO</title>
+</head>
+
+<body>
+	<div class='frame'>
+		<div class='main_frame'>
+			<div class='left_frame'>
+				<div class='left_frame_1'>
+					<div class="left_frame_1_1">
+						<img src="images/profile.png" alt="profil rasmi" class="profile_img">
+					</div>
+					<div class="left_frame_1_2">
+						<%= user.name %>
+					</div>
+					<div class="left_frame_1_3">
+						<%= user.profession %>
+					</div>
+					<div class="left_frame_1_icons">
+						<a class="link_href" href="">
+							<div class="icon">
+								<img src="icon/dribbble.svg" class="icon-1" />
+							</div>
+						</a>
+						<a class="link_href" href="">
+							<div class="icon">
+								<img src="icon/youtube.svg" class="icon-1" />
+							</div>
+						</a>
+						<a class="link_href" href="">
+							<div class="icon">
+								<img src="icon/linkedin.svg" class="icon-1" />
+							</div>
+						</a>
+						<a class="link_href" href="">
+							<div class="icon">
+								<img src="icon/twitter.svg" class="icon-1" />
+							</div>
+						</a>
+						<a class="link_href" href="">
+							<div class="icon">
+								<img src="icon/instagram.svg" class="icon-1" />
+							</div>
+						</a>
+						<a class="link_href" href="">
+							<div class="icon">
+								<img src="icon/facebook.svg" class="icon-1" />
+							</div>
+						</a>
+
+
+					</div>
+				</div>
+				<div class='marginer'></div>
+				<div class='left_frame_2'>
+					<div class="left_frame_2_row">
+						<dt class="left_frame_2_row_dt">Age:</dt>
+						<dd>
+							<%= user.age%>
+						</dd>
+					</div>
+					<div class="left_frame_2_row">
+						<dt class="left_frame_2_row_dt">Residence:</dt>
+						<dd>
+							<%= user.residence %>
+						</dd>
+					</div>
+					<div class="left_frame_2_row">
+						<dt class="left_frame_2_row_dt">Freelance:</dt>
+						<dd style="color: green">Available</dd>
+					</div>
+					<div class="left_frame_2_row">
+						<dt class="left_frame_2_row_dt">Address:</dt>
+						<dd>
+							<%= user.address %>
+						</dd>
+					</div>
+				</div>
+				<div class='marginer'></div>
+				<div class='left_frame_3'>
+					<h4 class="section_title">Languages</h4>
+					<dl class="progress_list">
+						<div class="progress_item">
+							<dt>
+								<%= user.languages[0].name %>
+							</dt>
+							<dd>
+								<%= user.languages[0].percent %>%
+							</dd>
+							<dd class="bar">
+								<div class="bar_fill" style="width: <%= user.languages[0].percent %>%;"></div>
+							</dd>
+						</div>
+
+						<div class="progress_item">
+							<dt>
+								<%= user.languages[1].name %>
+							</dt>
+							<dd>
+								<%= user.languages[1].percent %>%
+							</dd>
+							<dd class="bar">
+								<div class="bar_fill" style="width: <%= user.languages[1].percent %>%;"></div>
+							</dd>
+						</div>
+
+						<div class="progress_item">
+							<dt>
+								<%= user.languages[2].name %>
+							</dt>
+							<dd>
+								<%= user.languages[2].percent %>%
+							</dd>
+							<dd class="bar">
+								<div class="bar_fill" style="width: <%= user.languages[2].percent %>%;"></div>
+							</dd>
+						</div>
+					</dl>
+				</div>
+				<div class='marginer'></div>
+				<div class='left_frame_4'>
+					<h4 class="section_title">Skills</h4>
+					<dl class="progress_list">
+						<div class="progress_item">
+							<dt>
+								<%= user.skills[0].name %>
+							</dt>
+							<dd>
+								<%= user.skills[0].percent %>%
+							</dd>
+							<dd class="bar">
+								<div class="bar_fill" style="width: <%= user.skills[0].percent %>%;"></div>
+							</dd>
+						</div>
+
+						<div class="progress_item">
+							<dt>
+								<%= user.skills[1].name %>
+							</dt>
+							<dd>
+								<%= user.skills[1].percent %>%
+							</dd>
+							<dd class="bar">
+								<div class="bar_fill" style="width: <%= user.skills[1].percent %>%;"></div>
+							</dd>
+						</div>
+
+						<div class="progress_item">
+							<dt>
+								<%= user.skills[2].name %>
+							</dt>
+							<dd>
+								<%= user.skills[2].percent %>%
+							</dd>
+							<dd class="bar">
+								<div class="bar_fill" style="width: <%= user.skills[2].percent %>%;"></div>
+							</dd>
+						</div>
+						<div class="progress_item">
+							<dt>
+								<%= user.skills[3].name %>
+							</dt>
+							<dd>
+								<%= user.skills[3].percent %>%
+							</dd>
+							<dd class="bar">
+								<div class="bar_fill" style="width: <%= user.skills[3].percent %>%;"></div>
+							</dd>
+						</div>
+						<div class="progress_item">
+							<dt>
+								<%= user.skills[4].name %>
+							</dt>
+							<dd>
+								<%= user.skills[4].percent %>%
+							</dd>
+							<dd class="bar">
+								<div class="bar_fill" style="width: <%= user.skills[4].percent %>%;"></div>
+							</dd>
+						</div>
+
+					</dl>
+				</div>
+
+
+				<div class='marginer'></div>
+				<div class='left_frame_5'>
+					<h4 class="section_title">Extra Skills</h4>
+					<ul class="extra_list">
+						<li>
+							<img src="icon/extra_skill_icon.svg" alt="" class="extra_icon">
+							<%= user.extra_skills[0] %>
+						</li>
+						<li>
+							<img src="icon/extra_skill_icon.svg" alt="" class="extra_icon">
+							<%= user.extra_skills[1] %>
+						</li>
+						<li>
+							<img src="icon/extra_skill_icon.svg" alt="" class="extra_icon">
+							<%= user.extra_skills[2] %>
+						</li>
+						<li>
+							<img src="icon/extra_skill_icon.svg" alt="" class="extra_icon">
+							<%= user.extra_skills[3] %>
+						</li>
+					</ul>
+				</div> <!-- /left_frame_5 -->
+				<div class='marginer'></div>
+
+				<a href="/cv.pdf" download class="download_btn">
+					DOWNLOAD CV
+					<img src="icon/vector.svg" alt="" class="download_icon">
+				</a>
+
+			</div>
+			<div class='middle_frame'>
+				<section class="hero">
+					<span class="shape circle yellow pos_1"></span>
+					<span class="shape circle green pos_2"></span>
+					<span class="shape square blue pos_3"></span>
+					<span class="shape circle yellow pos_4"></span>
+					<span class="shape circle green pos_5"></span>
+					<span class="shape square yellow pos_6"></span>
+					<span class="shape triangle red pos_7">△</span>
+
+					<div class="hero_text">
+						<h1 class="hero_title">
+							I'm <%= user.name %><br>
+								<span class="highlight">Software</span> Engineer
+						</h1>
+						<p class="hero_desc">
+							<%= user.service_desc %>
+						</p>
+						<a href="#contact" class="hire_btn">
+							HIRE ME
+							<img src="icon/vector.svg" alt="" class="hire_icon">
+						</a>
+					</div>
+
+					<img src="images/banner.png" alt="<%= user.name %> rasmi" class="hero_img">
+				</section>
+
+				<section class="services">
+					<h2 class="block_title">My Services</h2>
+					<p class="block_desc">
+						<%= user.service_desc %>
+					</p>
+
+					<div class="services_grid">
+
+						<div class="service_card">
+							<img src="icon/coding.svg" alt="" class="service_icon">
+							<h3 class="service_title">
+								<%= user.services[0].title %>
+							</h3>
+							<p class="service_desc">
+								<%= user.services[0].desc %>
+							</p>
+						</div>
+
+						<div class="service_card">
+							<img src="icon/illustration.svg" alt="" class="service_icon">
+							<h3 class="service_title">
+								<%= user.services[1].title %>
+							</h3>
+							<p class="service_desc">
+								<%= user.services[1].desc %>
+							</p>
+						</div>
+
+						<div class="service_card">
+							<img src="icon/microphone.svg" alt="" class="service_icon">
+							<h3 class="service_title">
+								<%= user.services[2].title %>
+							</h3>
+							<p class="service_desc">
+								<%= user.services[2].desc %>
+							</p>
+						</div>
+
+						<div class="service_card">
+							<img src="icon/game-development.svg" alt="" class="service_icon">
+							<h3 class="service_title">
+								<%= user.services[3].title %>
+							</h3>
+							<p class="service_desc">
+								<%= user.services[3].desc %>
+							</p>
+						</div>
+
+						<div class="service_card">
+							<img src="icon/photographer.svg" alt="" class="service_icon">
+							<h3 class="service_title">
+								<%= user.services[4].title %>
+							</h3>
+							<p class="service_desc">
+								<%= user.services[4].desc %>
+							</p>
+						</div>
+
+						<div class="service_card">
+							<h3 class="service_title">Advertising</h3>
+							<p class="service_desc">
+								Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+								Vitae nulla diam in ac dictum a urna viverra morbi.
+							</p>
+							<a href="#" class="order_link">ORDER NOW <i class="fa fa-angle-right"></i></a>
+						</div>
+
+					</div> <!-- /services_grid -->
+				</section> <!-- /services -->
+
+			</div>
+
+			<div class='right_frame'>
+
+				<button class="theme_btn" aria-label="Tungi rejim">
+					<img src="menu_icon/contrast.svg" alt="Tungi rejim" class="theme_icons">
+				</button>
+
+				<nav class="side_nav">
+					<!-- <a href="#contact" class="nav_btn" data-title="Contact">
+						<img src="menu_icon/union.svg" alt="" class="nav_icon">
+					</a> -->
+					<a href="#home" class="nav_btn active" data-title="Home">
+						<img src="menu_icon/home.svg" alt="" class="nav_icon">
+					</a>
+					<a href="#services" class="nav_btn" data-title="Services">
+						<img src="menu_icon/services.svg" alt="" class="nav_icon">
+					</a>
+					<a href="#education" class="nav_btn" data-title="Education">
+						<img src="menu_icon/cv.svg" alt="" class="nav_icon">
+					</a>
+					<a href="#portfolio" class="nav_btn" data-title="Portfolio">
+						<img src="menu_icon/portfolio.svg" alt="" class="nav_icon">
+					</a>
+					<a href="#blog" class="nav_btn" data-title="Blog">
+						<img src="menu_icon/blog.svg" alt="" class="nav_icon">
+					</a>
+					<a href="#contact" class="nav_btn" data-title="Contact">
+						<img src="menu_icon/contact.svg" alt="" class="nav_icon">
+					</a>
+				</nav>
+			</div>
+		</div>
+	</div>
+</body>
+
+</html>
