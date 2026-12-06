@@ -1,12 +1,12 @@
 // console.log('Jack Ma maslahatlari')
-// const list = [
-// 	'yahshi talaba boling', // 0-20
-// 	'togri boshliq tanlang va koproq hato qiling', // 20-30
-// 	'uzingizga ishlashingizni boshlang', // 30-40
-// 	'siz kuchli bolgan narsalarni qiling', //40-50
-// 	'yoshlarga investitsiya qiling', // 50-60
-// 	'endi dam oling, foydasi yoq endi', // 60
-// ]
+const list = [
+	'yahshi talaba boling', // 0-20
+	'togri boshliq tanlang va koproq hato qiling', // 20-30
+	'uzingizga ishlashingizni boshlang', // 30-40
+	'siz kuchli bolgan narsalarni qiling', //40-50
+	'yoshlarga investitsiya qiling', // 50-60
+	'endi dam oling, foydasi yoq endi', // 60
+]
 
 // ===========================================================================
 // Callback functions
@@ -78,13 +78,24 @@
 
 // A-TASK: countLetter
 
-function countLetter(letter, word) {
-	let count = 0
-	for (let i = 0; i < word.length; i++) {
-		if (word[i] === letter) count++
-	}
-	return count
-}
+// function countLetter(letter, word) {
+// 	let count = 0
+// 	for (let i = 0; i < word.length; i++) {
+// 		if (word[i] === letter) count++
+// 	}
+// 	return count
+// }
 
-const natija = countLetter('a', 'panajam pa taparam mahpratholam')
-console.log(natija)
+// const natija = countLetter('a', 'panajam pa taparam mahpratholam')
+// console.log(natija)
+
+// function harfSana(harf, soz) {
+// 	let count = 0
+// 	for (let i = 0; i < soz.length; i++) {
+// 		if (soz[i] === harf) count++
+// 	}
+// 	return count
+// }
+
+// const natija = harfSana('s', 'zso')
+// console.log(natija)
