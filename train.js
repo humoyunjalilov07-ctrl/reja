@@ -99,3 +99,16 @@ const list = [
 
 // const natija = harfSana('s', 'zso')
 // console.log(natija)
+
+// const a = 'wdknfvwune912398402efrncvjsdnvun24f3284ru35gubrvu248h429uerv34ubf'
+
+function countNum(a) {
+	let count = 0
+	// console.log(a.length)
+	for (let i = 0; i < a.length; i++) {
+		if (a[i] >= 0 && a[i] <= 9) count++
+	}
+	return count
+}
+const natija = countNum('3dknfvwune912398402efrncvjsdnvun24')
+console.log(natija)
