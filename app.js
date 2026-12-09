@@ -5,6 +5,7 @@ const http = require('http')
 
 //MOMGO DB call - chaqrish
 const db = require('./server').db()
+const mongodb = require('mongodb')
 
 // 1  Kirish kodlari
 app.use(express.static('public'))
@@ -20,32 +21,45 @@ app.set('view engine', 'ejs')
 // 4  Routing code
 
 app.post('/create-item', (req, res) => {
+	// step 1  Front end dan back endga sorov yuborish
 	console.log('User entered /create-item')
+	//  step 2 Back endga kirish
 	console.log(req.body)
 	const new_reja = req.body.reja
+	// step 3  back enddan databasega jonash
+
 	db.collection('plans').insertOne({ reja: new_reja }, (err, data) => {
-		if (err) {
-			console.log(err)
-			res.end('Something went wrong')
-		} else {
-			res.end('successfully added ')
-		}
+		// step 4  back endagi malumotni db ga yozish
+		console.log(data.ops)
+		res.json(data.ops[0])
 	})
 })
 
-app.get('/author', (req, res) => {
-	res.render('author', { user: user })
+app.post('/delete-item', (req, res) => {
+	const id = req.body.id
+	db.collection('plans').deleteOne(
+		{ _id: new mongodb.ObjectId(id) },
+		function (err, data) {
+			res.json({ state: 'success' })
+		},
+	)
 })
 
+// step 1  Front end dan back endga sorov yuborish
 app.get('/', function (req, res) {
+	//  step 2 Back endga kirish
 	console.log('User entered /')
+	// step 3  back enddan databasega jonash
 	db.collection('plans')
 		.find()
 		.toArray((err, data) => {
+			// step 4 DB dan malumotni olishi
 			if (err) {
 				console.log(err)
 				res.end('Something went wrong')
 			} else {
+				// step 5 back endda HTML qurildi va frontendga jonatildi
+
 				res.render('reja', { items: data })
 			}
 		})

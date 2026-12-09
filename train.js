@@ -1,12 +1,12 @@
 // console.log('Jack Ma maslahatlari')
-const list = [
-	'yahshi talaba boling', // 0-20
-	'togri boshliq tanlang va koproq hato qiling', // 20-30
-	'uzingizga ishlashingizni boshlang', // 30-40
-	'siz kuchli bolgan narsalarni qiling', //40-50
-	'yoshlarga investitsiya qiling', // 50-60
-	'endi dam oling, foydasi yoq endi', // 60
-]
+// const list = [
+// 	'yahshi talaba boling', // 0-20
+// 	'togri boshliq tanlang va koproq hato qiling', // 20-30
+// 	'uzingizga ishlashingizni boshlang', // 30-40
+// 	'siz kuchli bolgan narsalarni qiling', //40-50
+// 	'yoshlarga investitsiya qiling', // 50-60
+// 	'endi dam oling, foydasi yoq endi', // 60
+// ]
 
 // ===========================================================================
 // Callback functions
@@ -102,13 +102,29 @@ const list = [
 
 // const a = 'wdknfvwune912398402efrncvjsdnvun24f3284ru35gubrvu248h429uerv34ubf'
 
-function countNum(a) {
-	let count = 0
-	// console.log(a.length)
-	for (let i = 0; i < a.length; i++) {
-		if (a[i] >= 0 && a[i] <= 9) count++
+// function countNum(a) {
+// 	let count = 0
+// 	// console.log(a.length)
+// 	for (let i = 0; i < a.length; i++) {
+// 		if (a[i] >= 0 && a[i] <= 9) count++
+// 	}
+// 	return count
+// }
+// const natija = countNum('3dknfvwune912398402efrncvjsdnvun24')
+// console.log(natija)
+
+function checkContent(soz1, soz2) {
+	if (soz1.length === soz2.length) {
+		for (let i = 0; i < soz1.length; i++) {
+			if (!soz2.includes(soz1[i])) {
+				return false
+			} else {
+				return true
+			}
+		}
+	} else {
+		return false
 	}
-	return count
 }
-const natija = countNum('3dknfvwune912398402efrncvjsdnvun24')
-console.log(natija)
+
+console.log(checkContent('salo', 'salom'))
