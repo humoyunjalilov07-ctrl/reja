@@ -122,3 +122,78 @@
 // 	result = await maslahatBering(45)
 // 	console.log('Maslahat 1 :', result)
 // })()
+const moment = require('moment')
+
+class Shop {
+	constructor(non, gosht, sut) {
+		this.non = non
+		this.gosht = gosht
+		this.sut = sut
+	}
+
+	qoldiq() {
+		const vaqt = moment().format('HH:mm')
+		const natija = `Hozir ${vaqt} da ${this.non}ta non, ${this.gosht}kg gosht va ${this.sut}l sut mavjud!`
+		console.log(natija)
+		return natija
+	}
+
+	sotish(mahsulot, soni) {
+		const vaqt = moment().format('HH:mm')
+
+		if (mahsulot === 'non') {
+			if (this.non >= soni) {
+				this.non -= soni
+				console.log(`Hozir ${vaqt} da ${soni}ta non sotildi!`)
+			} else {
+				console.log(
+					`Hozir ${vaqt} da dokonda yetarli non yo'q (bori: ${this.non}ta)`,
+				)
+			}
+		} else if (mahsulot === 'gosht') {
+			if (this.gosht >= soni) {
+				this.gosht -= soni
+				console.log(`Hozir ${vaqt} da ${soni}kg gosht sotildi!`)
+			} else {
+				console.log(
+					`Hozir ${vaqt} da dokonda yetarli gosht yo'q (bori: ${this.gosht}kg)`,
+				)
+			}
+		} else if (mahsulot === 'sut') {
+			if (this.sut >= soni) {
+				this.sut -= soni
+				console.log(`Hozir ${vaqt} da ${soni}l sut sotildi!`)
+			} else {
+				console.log(
+					`Hozir ${vaqt} da dokonda yetarli sut yo'q (bori: ${this.sut}l)`,
+				)
+			}
+		} else {
+			console.log(`Hozir ${vaqt} da bunday mahsulot mavjud emas!`)
+		}
+	}
+
+	qabul(mahsulot, soni) {
+		const vaqt = moment().format('HH:mm')
+
+		if (mahsulot === 'non') {
+			this.non += soni
+			console.log(`Hozir ${vaqt} da ${soni}ta non qabul qilindi!`)
+		} else if (mahsulot === 'gosht') {
+			this.gosht += soni
+			console.log(`Hozir ${vaqt} da ${soni}kg gosht qabul qilindi!`)
+		} else if (mahsulot === 'sut') {
+			this.sut += soni
+			console.log(`Hozir ${vaqt} da ${soni}l sut qabul qilindi!`)
+		} else {
+			console.log(`Hozir ${vaqt} da bunday mahsulot qabul qilinmaydi!`)
+		}
+	}
+}
+
+// Tekshirish:
+const shop = new Shop(4, 5, 2)
+shop.qoldiq()
+shop.sotish('non', 3)
+shop.qabul('sut', 4)
+shop.qoldiq()
