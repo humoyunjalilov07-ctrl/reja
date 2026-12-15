@@ -263,11 +263,24 @@
 // shop1.sotish('non', 3)
 //===================================================================================================
 
-function aylantir(soz) {
-	const harf = soz.split('')
-	const teskari = harf.reverse()
-	const jamla = teskari.join('')
-	console.log(jamla)
-}
+// function aylantir(soz) {
+// 	const harf = soz.split('')
+// 	const teskari = harf.reverse()
+// 	const jamla = teskari.join('')
+// 	console.log(jamla)
+// }
 
-aylantir('salom')
+// aylantir('salom')
+
+//===================================================================================================
+
+function findDoublers(soz) {
+	for (let i = 0; i < soz.length - 1; i++) {
+		if (soz[i] === soz[i + 1] || soz.slice(i + 1).includes(soz[i])) {
+			return true
+		}
+	}
+	return false
+}
+const result = findDoublers('ssallom')
+console.log(result)
