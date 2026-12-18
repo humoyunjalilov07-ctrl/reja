@@ -274,13 +274,27 @@
 
 //===================================================================================================
 
-function findDoublers(soz) {
-	for (let i = 0; i < soz.length - 1; i++) {
-		if (soz[i] === soz[i + 1] || soz.slice(i + 1).includes(soz[i])) {
-			return true
+// function findDoublers(soz) {
+// 	for (let i = 0; i < soz.length - 1; i++) {
+// 		if (soz[i] === soz[i + 1] || soz.slice(i + 1).includes(soz[i])) {
+// 			return true
+// 		}
+// 	}
+// 	return false
+// }
+// const result = findDoublers('ssallom')
+// console.log(result)
+
+//==================================================================================================
+function countVowels(soz) {
+	const unlilar = 'aeiou'
+	let count = 0
+
+	for (const letter of soz.toLowerCase()) {
+		if (unlilar.includes(letter)) {
+			count++
 		}
 	}
-	return false
+	return count
 }
-const result = findDoublers('ssallom')
-console.log(result)
+console.log(countVowels('hellooo'))
